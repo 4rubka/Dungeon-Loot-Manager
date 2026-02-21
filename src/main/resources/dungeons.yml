@@ -1,0 +1,28 @@
+# Dungeon id format uses vanilla loot table path after minecraft:chests/
+# Example ids: simple_dungeon, abandoned_mineshaft, ancient_city, bastion_treasure
+
+dungeons: {}
+
+# Example:
+# dungeons:
+#   simple_dungeon:
+#     mode: REPLACE # REPLACE or APPEND
+#     variations:
+#       common:
+#         weight: 75
+#         items:
+#           - chance: 1.0
+#             min: 2
+#             max: 6
+#             item:
+#               ==: org.bukkit.inventory.ItemStack
+#               type: BREAD
+#       rare:
+#         weight: 25
+#         items:
+#           - chance: 0.25
+#             min: 1
+#             max: 1
+#             item:
+#               ==: org.bukkit.inventory.ItemStack
+#               type: DIAMOND

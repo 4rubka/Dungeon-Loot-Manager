@@ -1,0 +1,18 @@
+name: DungeonLootManager
+version: 1.0.0
+main: com.rubka.dungeonloot.DungeonLootPlugin
+api-version: 1.21
+authors: [_4rubka_]
+description: Configure custom weighted loot variations for vanilla dungeon chests.
+
+commands:
+  dungeonloot:
+    description: Open GUI editor for dungeon loot tables.
+    usage: /<command>
+    permission: dungeonloot.admin
+    aliases: [dloot, dlm]
+
+permissions:
+  dungeonloot.admin:
+    description: Full access to DungeonLootManager commands.
+    default: op

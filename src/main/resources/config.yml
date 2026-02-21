@@ -1,0 +1,5 @@
+settings:
+  # If true, and no variant is found for a dungeon, vanilla loot remains unchanged.
+  fallback-to-vanilla-if-no-variant: true
+  # Prefix for plugin messages.
+  chat-prefix: "&6[DungeonLoot]&r "
